@@ -1,5 +1,5 @@
 {
-  "packVersion": "2026-11-28-2236",
+  "packVersion": "2026-11-28-119",
   "minecraft": "1.20.1",
   "forge": "47.4.29",
   "server": {
@@ -122,7 +122,7 @@
     {
       "path": "config/embeddium-fingerprint.json",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/embeddium-fingerprint.json",
-      "sha1": "406ab3ec55db1203fddd3358bace04752ff464bc",
+      "sha1": "df38289085c77aba1c61969e55fbea2881f2aaff",
       "size": 427
     },
     {
@@ -260,8 +260,8 @@
     {
       "path": "config/mtsconfig.json",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/mtsconfig.json",
-      "sha1": "eb75939cda9716fdfda63da3eb5d4fe4d4868f7f",
-      "size": 13676
+      "sha1": "caa41df8c3db7cc980527c5761c381e408638d18",
+      "size": 13730
     },
     {
       "path": "config/mtsconfigclient.json",
@@ -290,7 +290,7 @@
     {
       "path": "config/oculus.properties",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/oculus.properties",
-      "sha1": "888335ea9653b2778abbb889f6ca8b988e10d608",
+      "sha1": "314b420898c7b017514d3928b6c9993dc5244ba7",
       "size": 253
     },
     {
@@ -434,8 +434,8 @@
     {
       "path": "config/teamops.properties",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/teamops.properties",
-      "sha1": "559cf31219a1b6a4b6cdea9a104b74d74f06a643",
-      "size": 9864
+      "sha1": "a5b52af7f10b2533c9171cc5d2a19a264806bdb2",
+      "size": 10730
     },
     {
       "path": "config/tfflight.properties",
@@ -788,14 +788,14 @@
     {
       "path": "mods/taskforce-vehicles-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/taskforce-vehicles-1.0.0.jar",
-      "sha1": "e4e83627f1e5d3f6ba561872f30aa649aff72020",
-      "size": 2394869
+      "sha1": "00e545d89916bf4a98c8d04ad5545cb5d28991f4",
+      "size": 6171384
     },
     {
       "path": "mods/teamops-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/teamops-1.0.0.jar",
-      "sha1": "a54838bbc9f3f4b59e87e2c4779dd482917aeeac",
-      "size": 10831840
+      "sha1": "4598096aa934fe42c842c3e02291428433712e82",
+      "size": 10835707
     },
     {
       "path": "mods/voicechat-forge-1.20.1-2.6.18.jar",

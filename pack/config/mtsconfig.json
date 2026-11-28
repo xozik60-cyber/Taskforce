@@ -162,7 +162,9 @@
       }
     },
     "joinedPlayers": {
-      "value": [],
+      "value": [
+        "debdb257-1d68-4aa8-a140-2ce59f4b2b5c"
+      ],
       "comment": "Listing of players that have joined this world.  Players will be given the manual on their first join."
     }
   },
