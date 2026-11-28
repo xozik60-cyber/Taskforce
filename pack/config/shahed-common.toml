@@ -1,0 +1,39 @@
+
+["Spawn Settings"]
+	#X координата спавна шахеда
+	#Range: -30000000 ~ 30000000
+	spawnX = 805
+	#Y координата спавна шахеда (высота)
+	#Range: 100 ~ 320
+	spawnY = 150
+	#Z координата спавна шахеда
+	#Range: -30000000 ~ 30000000
+	spawnZ = 1210
+	#Y координата цели (высота атаки)
+	#Range: -64 ~ 320
+	targetYLevel = 64
+
+["Cost Settings"]
+	#Стоимость вызова шахеда в монетах
+	#Range: 0 ~ 64
+	launchCostCoins = 10
+
+["Forbidden Zones"]
+	#Запретные зоны для атаки
+	#Формат: "x1,z1,x2,z2" где x1,z1 - первый угол, x2,z2 - второй угол
+	#Пример: "0,0,100,100" запрещает область от 0,0 до 100,100
+	forbiddenZones = ["0,0,100,100"]
+
+["Explosion Effects"]
+	#Включить частицы при взрыве
+	explosionParticlesEnabled = true
+	#Множитель количества частиц (0-500, 100 = стандартное количество)
+	#Range: 0 ~ 500
+	explosionParticleMultiplier = 100
+	#Взрыв ломает блоки
+	explosionBreaksBlocks = true
+
+[Debug]
+	#Включить логи о запусках шахедов в консоль
+	loggingEnabled = false
+

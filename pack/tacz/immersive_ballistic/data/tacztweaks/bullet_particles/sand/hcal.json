@@ -1,0 +1,49 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:50bmg"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:sand",
+    "#immersive_ballistic:sand"
+  ],
+  "hit": [
+    {
+      "particle": "minecraft:block %s ",
+      "count": 10,
+      "speed": 1.5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:sand_dust_cloud %s 2.2 35",
+      "count": 1,
+      "speed": 1.2,
+      "force": true
+    }
+  ],
+  "pierce": [
+    {
+      "particle": "minecraft:block %s",
+      "count": 20,
+      "speed": 2,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:sand_dust_cloud %s 2.2 35",
+      "count": 1,
+      "speed": 1.2,
+      "force": true
+    }
+  ],
+  "break": [
+    {
+      "particle": "immersive_ballistic:sand_dust_cloud %s 2.2 35",
+      "count": 1,
+      "speed": 1.2,
+      "force": true
+    }
+  ]
+}

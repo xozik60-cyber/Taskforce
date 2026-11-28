@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "tacz:gun_display_case",
+    "#forge:glass",
+    "#forge:glass_panes"
+  ]
+}

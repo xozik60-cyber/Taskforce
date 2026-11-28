@@ -1,0 +1,85 @@
+{
+  "channels": {
+    "throttle": 1,
+    "yaw": 0,
+    "pitch": 3,
+    "roll": 2,
+    "armButton": 0,
+    "armChannel": 0,
+    "gimbal": -1
+  },
+  "arm": {
+    "channel": 0,
+    "isButton": true,
+    "invert": false
+  },
+  "bindings": {
+    "arm": {
+      "channel": 0,
+      "isButton": true
+    },
+    "exit": {
+      "channel": -1,
+      "isButton": true
+    },
+    "bomb": {
+      "channel": -1,
+      "isButton": true
+    },
+    "zoom": {
+      "channel": -1,
+      "isButton": true
+    },
+    "rth": {
+      "channel": -1,
+      "isButton": true
+    },
+    "hover": {
+      "channel": -1,
+      "isButton": true
+    },
+    "fire_rocket": {
+      "channel": -1,
+      "isButton": true
+    },
+    "focus": {
+      "channel": -1,
+      "isButton": true
+    },
+    "interact": {
+      "channel": -1,
+      "isButton": true
+    }
+  },
+  "inversion": {
+    "throttle": true,
+    "yaw": false,
+    "pitch": true,
+    "roll": false,
+    "gimbal": false
+  },
+  "deadzone": 0.05,
+  "axisRange": [
+    -1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0
+  ],
+  "device": {
+    "guid": "78696e70757401000000000000000000",
+    "name": "Xbox Controller"
+  },
+  "armDefaultMigrated": true
+}

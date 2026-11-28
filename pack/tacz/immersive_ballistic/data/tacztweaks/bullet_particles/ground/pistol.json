@@ -1,0 +1,23 @@
+{
+  "type": "block",
+  "blocks": [
+    "#tacztweaks:dirt",
+    "#immersive_ballistic:dirt",
+    "#tacztweaks:grass",
+    "#immersive_ballistic:grass"
+  ],
+  "hit": [
+    {
+      "particle": "immersive_ballistic:dirt_dust 0.5 25",
+      "count": 1,
+      "speed": 0.7,
+      "force": true
+    },
+    {
+      "particle": "minecraft:block %s",
+      "count": 10,
+      "speed": 2,
+      "force": true
+    }
+  ]
+}

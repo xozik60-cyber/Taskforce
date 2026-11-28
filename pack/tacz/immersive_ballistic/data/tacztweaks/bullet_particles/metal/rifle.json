@@ -1,0 +1,64 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:762x39",
+      "tacz:556x45",
+      "tacz:58x42",
+      "tacz:46x30",
+      "tacz:57x28",
+      "tacz:357mag",
+      "tacz:50ae",
+      "tacz:500mag",
+      "tacz:22wmr",
+      "tacz:308",
+      "hamster:medium_ammo",
+      "suffuse:12.7x55",
+      "suffuse:6x35mm",
+      "suffuse:boomstickshot",
+      "suffuse:545x39"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:metals/metal",
+    "#immersive_ballistic:metals/metal",
+    "#immersive_ballistic:metal"
+  ],
+  "hit": [
+    {
+      "particle": "immersive_ballistic:flash_impact %s 0.7 5",
+      "count": 1,
+      "speed": 0.5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:metal_spark 0 0 0",
+      "count": 50,
+      "speed": 3,
+      "force": true
+    }
+  ],
+  "pierce": [
+    {
+      "particle": "immersive_ballistic:flash_impact %s 0.7 5",
+      "count": 1,
+      "speed": 0.5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:metal_spark 0 0 0",
+      "count": 30,
+      "speed": 2,
+      "force": true
+    }
+  ],
+  "break": [
+    {
+      "particle": "immersive_ballistic:metal_spark 0 0 0",
+      "count": 4,
+      "speed": 2,
+      "force": true
+    }
+  ]
+}

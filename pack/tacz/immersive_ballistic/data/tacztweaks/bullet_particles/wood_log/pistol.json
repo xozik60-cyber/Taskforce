@@ -1,0 +1,22 @@
+{
+  "type": "block",
+  "blocks": [
+    "#tacztweaks:log",
+    "#immersive_ballistic:log"
+  ],
+  "hit": [
+    {
+      "particle": "immersive_ballistic:dust_cloud minecraft:white_wool 0.8 25",
+      "count": 1,
+      "speed": 0.4,
+      "duration": 5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:wood_log %s 0.5",
+      "count": 4,
+      "speed": 1.5,
+      "force": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+#Multiplier for SAM flight-trail puff spawn rate (2D big_smoke particles).
+# Default: 1.0
+# Range: 0.5 ~ 2.5
+trail_density = 1.0

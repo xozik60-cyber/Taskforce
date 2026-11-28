@@ -1,0 +1,21 @@
+
+#Air Strike settings (also adjustable in game with /airstrike)
+[strikes]
+	#Range: 1 ~ 100
+	mortarWave1Min = 9
+	#Range: 1 ~ 100
+	mortarWave1Max = 16
+	#Range: 1 ~ 100
+	mortarWave2Min = 2
+	#Range: 1 ~ 100
+	mortarWave2Max = 5
+	#Range: 1 ~ 100
+	airShellsMin = 19
+	#Range: 1 ~ 100
+	airShellsMax = 35
+	#Beacon cooldown after use, in seconds (0 disables the cooldown)
+	#Range: 0 ~ 3600
+	mortarCooldownSeconds = 200
+	#Range: 0 ~ 3600
+	airCooldownSeconds = 90
+

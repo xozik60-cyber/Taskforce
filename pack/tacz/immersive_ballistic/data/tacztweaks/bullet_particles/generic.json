@@ -1,0 +1,18 @@
+﻿{
+    "type": "block",
+    "hit": [
+        {
+            "particle": "immersive_ballistic:dust_cloud minecraft:white_wool 0.7 25",
+            "count": 1,
+            "speed": 1.2,
+            "duration": 5,
+            "force": true
+        },
+        {
+            "particle": "minecraft:block %s",
+            "count": 10,
+            "speed": 2,
+            "force": true
+        }
+    ]
+}

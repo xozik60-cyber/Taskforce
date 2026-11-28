@@ -1,0 +1,43 @@
+{
+  "type": "block",
+  "blocks": [
+    "#tacztweaks:gravel",
+    "#immersive_ballistic:gravel"
+  ],
+  "hit": [
+    {
+      "particle": "immersive_ballistic:dust_cloud minecraft:white_wool 0.8 25",
+      "count": 1,
+      "speed": 0.4,
+      "duration": 5,
+      "force": true
+    },
+    {
+      "particle": "minecraft:block %s",
+      "count": 5,
+      "speed": 2,
+      "force": true
+    }
+  ],
+  "pierce": [
+    {
+      "particle": "immersive_ballistic:debris %s 0.4",
+      "count": 10,
+      "speed": 5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:dust_cloud minecraft:white_wool 0.8 25",
+      "count": 1,
+      "speed": 0.4,
+      "force": true,
+      "duration": 5
+    },
+    {
+      "particle": "minecraft:block %s",
+      "count": 20,
+      "speed": 2,
+      "force": true
+    }
+  ]
+}

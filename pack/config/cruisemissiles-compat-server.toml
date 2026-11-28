@@ -1,0 +1,13 @@
+external_radar_targets = true
+sable_structures = true
+#Damage moving Sable blocks only; does not enable SAM terrain destruction.
+damage_sable_blocks = true
+# Default: 128
+# Range: 0 ~ 512
+max_sable_blocks_per_burst = 128
+#Additional radar entity IDs, e.g. othermod:aircraft. Also supports the cruisemissiles:radar_targets entity type tag.
+additional_entity_types = []
+#Friendly entity/sub-level UUIDs. Takes precedence over hostile UUIDs.
+friendly_uuids = []
+#Hostile entity/sub-level UUIDs; unknown targets are manual-fire only.
+hostile_uuids = []

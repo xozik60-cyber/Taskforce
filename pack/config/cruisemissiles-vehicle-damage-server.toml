@@ -1,0 +1,12 @@
+#Enable modular vehicle damage from this mod's explosions.
+enabled = true
+#Game blast damage multiplier; not a real-world blast model.
+# Default: 1.0
+# Range: 0.0 ~ 5.0
+blast_multiplier = 1.0
+#Virtual fragment packet damage multiplier; independent of cosmetic spark count.
+# Default: 1.0
+# Range: 0.0 ~ 5.0
+fragment_multiplier = 1.0
+#Route bounded explosion impulses through the vehicle physics adapter.
+physics_impulses = true

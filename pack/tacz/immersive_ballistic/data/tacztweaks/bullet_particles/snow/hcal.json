@@ -1,0 +1,73 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:50bmg"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:snow",
+    "#immersive_ballistic:snow"
+  ],
+  "hit": [
+    {
+      "particle": "minecraft:block %s ",
+      "count": 10,
+      "speed": 1.5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:dust_snow 2 35",
+      "count": 1,
+      "speed": 1.2,
+      "force": true,
+      "duration": 5
+    },
+    {
+      "particle": "immersive_ballistic:dirt_dust 2 35",
+      "count": 1,
+      "speed": 1.2,
+      "duration": 5,
+      "force": true
+    }
+  ],
+  "pierce": [
+    {
+      "particle": "minecraft:block %s",
+      "count": 20,
+      "speed": 2,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:dust_snow 2.4 45",
+      "count": 1,
+      "speed": 1.2,
+      "force": true,
+      "duration": 5
+    },
+    {
+      "particle": "immersive_ballistic:dirt_dust 2 45",
+      "count": 1,
+      "speed": 1.2,
+      "duration": 5,
+      "force": true
+    }
+  ],
+  "break": [
+    {
+      "particle": "immersive_ballistic:dust_snow 4 25",
+      "count": 1,
+      "speed": 1.0,
+      "force": true,
+      "duration": 5
+    },
+    {
+      "particle": "immersive_ballistic:dirt_dust 2 25",
+      "count": 1,
+      "speed": 1.0,
+      "duration": 5,
+      "force": true
+    }
+  ]
+}

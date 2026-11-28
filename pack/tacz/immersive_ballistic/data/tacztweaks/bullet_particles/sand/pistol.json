@@ -1,0 +1,21 @@
+{
+  "type": "block",
+  "blocks": [
+    "#tacztweaks:sand",
+    "#immersive_ballistic:sand"
+  ],
+  "hit": [
+    {
+      "particle": "minecraft:block %s ",
+      "count": 10,
+      "speed": 1.5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:sand_dust_cloud %s 0.5 30",
+      "count": 1,
+      "speed": 0.8,
+      "force": true
+    }
+  ]
+}

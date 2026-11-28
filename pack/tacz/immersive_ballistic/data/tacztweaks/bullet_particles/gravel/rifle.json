@@ -1,0 +1,69 @@
+{
+  "type": "block",
+  "target": {
+    "type": "ammo",
+    "values": [
+      "tacz:762x39",
+      "tacz:556x45",
+      "tacz:58x42",
+      "tacz:46x30",
+      "tacz:57x28",
+      "tacz:357mag",
+      "tacz:50ae",
+      "tacz:500mag",
+      "tacz:22wmr",
+      "tacz:308",
+      "hamster:medium_ammo",
+      "suffuse:12.7x55",
+      "suffuse:6x35mm",
+      "suffuse:boomstickshot",
+      "suffuse:545x39"
+    ]
+  },
+  "blocks": [
+    "#tacztweaks:gravel",
+    "#immersive_ballistic:gravel"
+  ],
+  "hit": [
+    {
+      "particle": "immersive_ballistic:dust_cloud minecraft:white_wool 1.2 25",
+      "count": 1,
+      "speed": 0.8,
+      "duration": 5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:debris %s 0.4",
+      "count": 10,
+      "speed": 6,
+      "force": true
+    },
+    {
+      "particle": "minecraft:block %s",
+      "count": 10,
+      "speed": 2,
+      "force": true
+    }
+  ],
+  "pierce": [
+    {
+      "particle": "immersive_ballistic:dust_cloud minecraft:white_wool 1.2 25",
+      "count": 1,
+      "speed": 0.8,
+      "duration": 5,
+      "force": true
+    },
+    {
+      "particle": "immersive_ballistic:debris %s",
+      "count": 10,
+      "speed": 6,
+      "force": true
+    },
+    {
+      "particle": "minecraft:block %s",
+      "count": 20,
+      "speed": 2,
+      "force": true
+    }
+  ]
+}
