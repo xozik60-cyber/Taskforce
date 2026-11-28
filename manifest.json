@@ -1,10 +1,10 @@
 {
-  "packVersion": "2026-11-28-1847",
+  "packVersion": "2026-11-28-1857",
   "minecraft": "1.20.1",
   "forge": "47.4.20",
   "server": {
-    "host": "26.217.163.187",
-    "port": 12345
+    "host": "5.83.140.251",
+    "port": 25598
   },
   "managedDirs": [
     "mods",
