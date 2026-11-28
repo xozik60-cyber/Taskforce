@@ -1,5 +1,5 @@
 {
-  "packVersion": "2026-11-28-2002",
+  "packVersion": "2026-11-28-2050",
   "minecraft": "1.20.1",
   "forge": "47.4.29",
   "server": {
@@ -784,12 +784,6 @@
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/taskforce-vehicles-1.0.0.jar",
       "sha1": "e4e83627f1e5d3f6ba561872f30aa649aff72020",
       "size": 2394869
-    },
-    {
-      "path": "mods/teamops-1.0.0 (21).jar",
-      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/teamops-1.0.0%20(21).jar",
-      "sha1": "88c26dedd9aef0f0a5f444a69901fb9178e63c1a",
-      "size": 10828215
     },
     {
       "path": "mods/teamops-1.0.0.jar",
