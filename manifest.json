@@ -1,5 +1,5 @@
 {
-  "packVersion": "2026-11-28-2050",
+  "packVersion": "2026-11-28-2102",
   "minecraft": "1.20.1",
   "forge": "47.4.29",
   "server": {
@@ -684,6 +684,12 @@
       "size": 8538633
     },
     {
+      "path": "mods/ivguard-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/ivguard-1.0.0.jar",
+      "sha1": "b724ada88e53cf4f0a40a80b00f51480d9e294af",
+      "size": 23902
+    },
+    {
       "path": "mods/kotlinforforge-4.12.0-all.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/kotlinforforge-4.12.0-all.jar",
       "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22",
@@ -788,8 +794,8 @@
     {
       "path": "mods/teamops-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/teamops-1.0.0.jar",
-      "sha1": "743e6da902376eda79c489e436faa702d6267642",
-      "size": 10829533
+      "sha1": "c226ea30c434a67541c15e4e05b0b2980ccfd2db",
+      "size": 10830761
     },
     {
       "path": "mods/voicechat-forge-1.20.1-2.6.18.jar",
@@ -804,8 +810,8 @@
       "size": 169451
     },
     {
-      "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge (1).jar",
-      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge%20(1).jar",
+      "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar",
       "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4",
       "size": 1105891
     },
