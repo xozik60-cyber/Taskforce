@@ -1,5 +1,5 @@
 {
-  "packVersion": "2026-11-28-119",
+  "packVersion": "2026-11-29-1908",
   "minecraft": "1.20.1",
   "forge": "47.4.29",
   "server": {
@@ -290,7 +290,7 @@
     {
       "path": "config/oculus.properties",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/oculus.properties",
-      "sha1": "314b420898c7b017514d3928b6c9993dc5244ba7",
+      "sha1": "653a9d0b162cd427f1e5fe042e4cb84fea78eed7",
       "size": 253
     },
     {
@@ -434,8 +434,8 @@
     {
       "path": "config/teamops.properties",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/teamops.properties",
-      "sha1": "a5b52af7f10b2533c9171cc5d2a19a264806bdb2",
-      "size": 10730
+      "sha1": "bb228c3048ea94081c489abf1d0e305eb69bdb1e",
+      "size": 11168
     },
     {
       "path": "config/tfflight.properties",
@@ -788,14 +788,14 @@
     {
       "path": "mods/taskforce-vehicles-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/taskforce-vehicles-1.0.0.jar",
-      "sha1": "00e545d89916bf4a98c8d04ad5545cb5d28991f4",
-      "size": 6171384
+      "sha1": "36a478ab4967b3974bd0c802e27c2c29460dee9b",
+      "size": 8599591
     },
     {
       "path": "mods/teamops-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/teamops-1.0.0.jar",
-      "sha1": "4598096aa934fe42c842c3e02291428433712e82",
-      "size": 10835707
+      "sha1": "2d58ca13340b5b2efc47b24ad48f980fb2c12f25",
+      "size": 10836834
     },
     {
       "path": "mods/voicechat-forge-1.20.1-2.6.18.jar",
@@ -808,6 +808,12 @@
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/walkietalkie-forge-1.20.1-1.3.0.jar",
       "sha1": "d24badc63364806f2878de5438d5f841a09b25bc",
       "size": 169451
+    },
+    {
+      "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "sha1": "6715c1d3758a3805589d82c41dc581537fe185cd",
+      "size": 1429424
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
