@@ -1,5 +1,5 @@
 {
-  "packVersion": "2026-11-30-1622",
+  "packVersion": "2026-11-30-1718",
   "minecraft": "1.20.1",
   "forge": "47.4.29",
   "server": {
@@ -794,8 +794,8 @@
     {
       "path": "mods/teamops-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/teamops-1.0.0.jar",
-      "sha1": "43f04aa759f905f6d3c08d70d08d0200c9ffd3f3",
-      "size": 10839712
+      "sha1": "c94d364badc92f5bd9495cf15be796d9466c6152",
+      "size": 10840230
     },
     {
       "path": "mods/voicechat-forge-1.20.1-2.6.18.jar",
