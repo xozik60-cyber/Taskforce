@@ -1,5 +1,5 @@
 {
-  "packVersion": "2026-12-01-1701",
+  "packVersion": "2026-12-01-1755",
   "minecraft": "1.20.1",
   "forge": "47.4.29",
   "server": {
@@ -494,8 +494,8 @@
     {
       "path": "config/voicechat/voicechat-client.properties",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/voicechat/voicechat-client.properties",
-      "sha1": "8a60b3e9e2bfdfa4c964925465acd20cf6e25234",
-      "size": 5062
+      "sha1": "4ef3d4f8dab9b42f6b7e6acd235dc66ba1fb16ca",
+      "size": 5060
     },
     {
       "path": "config/voicechat/voicechat-server.properties",
@@ -854,8 +854,8 @@
     {
       "path": "mods/tfmotors-0.1.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/tfmotors-0.1.0.jar",
-      "sha1": "f542d70e71add544ebd00545508b8e01c1115d57",
-      "size": 929785
+      "sha1": "6760e490d6d16417271b557ee27440443f49d3e9",
+      "size": 1154024
     },
     {
       "path": "mods/voicechat-forge-1.20.1-2.6.18.jar",
