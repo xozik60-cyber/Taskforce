@@ -1,5 +1,5 @@
 {
-  "packVersion": "2026-11-30-1718",
+  "packVersion": "2026-12-01-1701",
   "minecraft": "1.20.1",
   "forge": "47.4.29",
   "server": {
@@ -290,7 +290,7 @@
     {
       "path": "config/oculus.properties",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/oculus.properties",
-      "sha1": "653a9d0b162cd427f1e5fe042e4cb84fea78eed7",
+      "sha1": "dcf1a436a2f8bd7f940df936be982baddbace744",
       "size": 253
     },
     {
@@ -434,14 +434,20 @@
     {
       "path": "config/teamops.properties",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/teamops.properties",
-      "sha1": "bb228c3048ea94081c489abf1d0e305eb69bdb1e",
-      "size": 11168
+      "sha1": "90615d71f216be16d100eaad446ae8341f4c0cb1",
+      "size": 11852
     },
     {
       "path": "config/tfflight.properties",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/tfflight.properties",
       "sha1": "ba243a5b6aa63a418b0664b85eba7e47c0d03c31",
       "size": 1743
+    },
+    {
+      "path": "config/tfmotors-shells.properties",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/tfmotors-shells.properties",
+      "sha1": "e768aa974a9674e3f14ee738c016f68992117156",
+      "size": 830
     },
     {
       "path": "config/transition.json",
@@ -510,6 +516,54 @@
       "size": 3625
     },
     {
+      "path": "config/xaero/lib/client.cfg",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaero/lib/client.cfg",
+      "sha1": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf",
+      "size": 26
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaero/lib/common.cfg",
+      "sha1": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b",
+      "size": 236
+    },
+    {
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaero/lib/profiles/default.cfg",
+      "sha1": "253bac0f5181c8db8e488832c46a8d40018650cf",
+      "size": 121
+    },
+    {
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaero/lib/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75
+    },
+    {
+      "path": "config/xaero/world-map/client.cfg",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaero/world-map/client.cfg",
+      "sha1": "27b70648a1bccd0561ae94c0a1a978f283893dea",
+      "size": 521
+    },
+    {
+      "path": "config/xaero/world-map/common.cfg",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaero/world-map/common.cfg",
+      "sha1": "c3c64f24c8d33940264147473e4a1c8ba5c219ff",
+      "size": 141
+    },
+    {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaero/world-map/profiles/default.cfg",
+      "sha1": "2f1680b1a14bf8cc756c5911c9b9f90e119a365e",
+      "size": 1619
+    },
+    {
+      "path": "config/xaero/world-map/server_profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaero/world-map/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75
+    },
+    {
       "path": "config/xaerominimap-common.txt",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaerominimap-common.txt",
       "sha1": "9dfa008f15d138e34b337e8e67122ea0364b67c0",
@@ -534,14 +588,14 @@
       "size": 0
     },
     {
-      "path": "config/xaeroworldmap-common.txt",
-      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaeroworldmap-common.txt",
+      "path": "config/xaeroworldmap-common.txt.backup0",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaeroworldmap-common.txt.backup0",
       "sha1": "2654cb878cde3f8a7beaa75750a6ddd094cf8b97",
       "size": 120
     },
     {
-      "path": "config/xaeroworldmap.txt",
-      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaeroworldmap.txt",
+      "path": "config/xaeroworldmap.txt.backup0",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/xaeroworldmap.txt.backup0",
       "sha1": "f9f3473c03a6dd44911db71f46a9bc8598b01e0c",
       "size": 1218
     },
@@ -788,14 +842,20 @@
     {
       "path": "mods/taskforce-vehicles-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/taskforce-vehicles-1.0.0.jar",
-      "sha1": "36a478ab4967b3974bd0c802e27c2c29460dee9b",
-      "size": 8599591
+      "sha1": "e58ad9af7662626395458b6f7e289b92d82000ca",
+      "size": 5492754
     },
     {
       "path": "mods/teamops-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/teamops-1.0.0.jar",
-      "sha1": "c94d364badc92f5bd9495cf15be796d9466c6152",
-      "size": 10840230
+      "sha1": "67fa5d8ea84ce3f53214ef877056cc71e74e79a6",
+      "size": 10848925
+    },
+    {
+      "path": "mods/tfmotors-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/mods/tfmotors-0.1.0.jar",
+      "sha1": "f542d70e71add544ebd00545508b8e01c1115d57",
+      "size": 929785
     },
     {
       "path": "mods/voicechat-forge-1.20.1-2.6.18.jar",
