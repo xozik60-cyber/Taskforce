@@ -1,0 +1,17 @@
+{
+  "version": "2026-12-02T13:26:24.996Z",
+  "telegram": "https://t.me/taskforcemilitary",
+  "discord": "https://discord.gg/g87xghbHG",
+  "files": {
+    "map": {
+      "name": "map.jpg",
+      "sha1": "55efcdd7328c3101a8b7cddc79ca2d8b6499e858",
+      "size": 255828
+    },
+    "emblem": {
+      "name": "emblem.png",
+      "sha1": "d584a3059e5937da73aae8c0dd44a772198081ae",
+      "size": 28414
+    }
+  }
+}

@@ -1,0 +1,2 @@
+telegram=https://t.me/taskforcemilitary
+discord=https://discord.gg/g87xghbHG
