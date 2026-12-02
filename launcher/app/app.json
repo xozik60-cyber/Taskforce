@@ -1,0 +1,130 @@
+{
+  "version": "2026-12-02T13:29:08Z",
+  "files": [
+    {
+      "path": "launcher.config.json",
+      "sha1": "946716d4c90e0231c9a62244f28a718b44561a13",
+      "size": 484
+    },
+    {
+      "path": "src/app-version.txt",
+      "sha1": "c13e17717908c62c8c33b5b5ae7537fad1c0a66b",
+      "size": 20
+    },
+    {
+      "path": "src/boot.js",
+      "sha1": "4348377a8096c5663cf89346981f45be87845281",
+      "size": 3269
+    },
+    {
+      "path": "src/core/appupdate.js",
+      "sha1": "030c1ef187954f73b991a282d438c9729dfb2a4b",
+      "size": 2970
+    },
+    {
+      "path": "src/core/auth.js",
+      "sha1": "63687ab6911a564e596b398f7168f763bff847ac",
+      "size": 1322
+    },
+    {
+      "path": "src/core/forge.js",
+      "sha1": "34929c95272098c05f1ce9025d0f9b2470ca766b",
+      "size": 2995
+    },
+    {
+      "path": "src/core/http.js",
+      "sha1": "ead0bcfd800c552c43a4161ca77fa6990b809209",
+      "size": 5748
+    },
+    {
+      "path": "src/core/index.js",
+      "sha1": "3aac6084e460e5325d41af32d3466e930779be72",
+      "size": 6535
+    },
+    {
+      "path": "src/core/java.js",
+      "sha1": "98e42c5e82bf1af83392e9bb7bc2182c24f62459",
+      "size": 2995
+    },
+    {
+      "path": "src/core/launch.js",
+      "sha1": "5d5651cd2f7f56969f90817548a7dd2ffb3adf25",
+      "size": 4214
+    },
+    {
+      "path": "src/core/minecraft.js",
+      "sha1": "c988a11c93f4f1930adee5ff1405b67955ad737b",
+      "size": 8769
+    },
+    {
+      "path": "src/core/pack.js",
+      "sha1": "5f1beb6725f2d5129752b4b21bbdc163758ee8b5",
+      "size": 4497
+    },
+    {
+      "path": "src/core/status.js",
+      "sha1": "8e9086133c6a666f09955be43e15839679215d90",
+      "size": 3376
+    },
+    {
+      "path": "src/core/theme.js",
+      "sha1": "56e7574da3855d7b2b89eb66e6c3a88e268476a2",
+      "size": 3615
+    },
+    {
+      "path": "src/core/zip.js",
+      "sha1": "98efda4f5620cb2ae824d0deabf89df1ac830419",
+      "size": 2263
+    },
+    {
+      "path": "src/main/main.js",
+      "sha1": "c408b91a039a466a5997e06472598db06b4faf0d",
+      "size": 6659
+    },
+    {
+      "path": "src/main/preload.js",
+      "sha1": "fa947814ef830b2cb794412368660ad7ebfcbfd7",
+      "size": 859
+    },
+    {
+      "path": "src/renderer/assets/background.svg",
+      "sha1": "fba78b3e5c4e58b2cf080ad4f0bd6bfc14758223",
+      "size": 216543
+    },
+    {
+      "path": "src/renderer/assets/emblem.png",
+      "sha1": "3321d311684096b1a24a70f07ff118b5dbdfe810",
+      "size": 28414
+    },
+    {
+      "path": "src/renderer/assets/icon.png",
+      "sha1": "22b2f4559fcc28d752e13e8ca66cbbf4cac842cf",
+      "size": 2120
+    },
+    {
+      "path": "src/renderer/assets/logo.svg",
+      "sha1": "1f5087482caea7a6585b09286e361d46bfa9d0ff",
+      "size": 911
+    },
+    {
+      "path": "src/renderer/assets/map.jpg",
+      "sha1": "a88a196ba6f768659d82b7ebc85eb04489731903",
+      "size": 255828
+    },
+    {
+      "path": "src/renderer/index.html",
+      "sha1": "a932ad6407b75ce1728216a8cc2bc4138136814a",
+      "size": 4149
+    },
+    {
+      "path": "src/renderer/renderer.js",
+      "sha1": "496ee01b00552649220d4d68ea0acc4fe385e475",
+      "size": 5653
+    },
+    {
+      "path": "src/renderer/style.css",
+      "sha1": "66db68f40f4085ac3ca353b86c8fd669f5b81051",
+      "size": 7440
+    }
+  ]
+}

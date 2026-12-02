@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 60">
+  <!-- ВРЕМЕННЫЙ логотип. Замените файл на официальный logo.svg. -->
+  <rect x="2" y="4" width="52" height="52" fill="#d9a21b"/>
+  <path d="M2 14V4h10M54 14V4H44M2 46v10h10M54 46v10H44" fill="none" stroke="#0c0e09" stroke-width="2"/>
+  <path fill="#0c0e09" d="M11 15h25v7h-9v23h-7V22h-9zM38 15h11v7h-4v6h4v7h-4v10h-7z"/>
+  <text x="68" y="33" font-family="Bahnschrift,'Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="800" font-size="27" textLength="170" lengthAdjust="spacingAndGlyphs" fill="#e9edd8">TASKFORCE</text>
+  <rect x="68" y="40" width="170" height="1" fill-opacity=".5" fill="#d9a21b"/>
+  <text x="68" y="53" font-family="Bahnschrift,'Arial Narrow','Segoe UI',Arial,sans-serif" font-weight="600" font-size="11" textLength="142" lengthAdjust="spacing" fill="#a6b574">MILITARY</text>
+</svg>

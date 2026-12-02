@@ -1,0 +1,22 @@
+{
+  "brand": "TaskForce",
+  "dataDirName": "TaskForce",
+  "manifestUrl": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/manifest.json",
+  "server": {
+    "name": "TaskForce Military",
+    "host": "5.83.140.251",
+    "port": 25598
+  },
+  "status": {
+    "httpUrl": "",
+    "intervalSec": 30
+  },
+  "auth": "offline",
+  "connectMode": "quickplay",
+  "memory": "auto",
+  "extraJvmArgs": [
+    "-XX:+UseG1GC",
+    "-XX:MaxGCPauseMillis=50"
+  ],
+  "closeOnLaunch": true
+}
