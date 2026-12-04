@@ -1,5 +1,5 @@
 {
-  "packVersion": "2026-12-02-1727",
+  "packVersion": "2026-12-04-1731",
   "minecraft": "1.20.1",
   "forge": "47.4.29",
   "server": {
@@ -374,7 +374,7 @@
     {
       "path": "config/superbwarfare-client.toml",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/superbwarfare-client.toml",
-      "sha1": "1c315838735067baa0d210ccb729d0c19a67f1f5",
+      "sha1": "42f14bb3cedda3c934547dc73544eb1f323631d7",
       "size": 3774
     },
     {
@@ -392,8 +392,8 @@
     {
       "path": "config/tacz-client.toml",
       "url": "https://raw.githubusercontent.com/xozik60-cyber/Taskforce/main/pack/config/tacz-client.toml",
-      "sha1": "149d2b7e7f7c9636454a8e37989c2bf6881cf052",
-      "size": 6077
+      "sha1": "1d8b766d74dd680a1c6cabaa0d843ae03912fad4",
+      "size": 6083
     },
     {
       "path": "config/tacz-common.toml",
